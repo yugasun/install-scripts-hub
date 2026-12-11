@@ -34,6 +34,7 @@
 - Add the shell script to [public/installs](public/installs).
 - Add/modify entries in the corresponding JSON files (e.g., [public/scripts.en.json](public/scripts.en.json), [public/scripts.zh.json](public/scripts.zh.json), plus [public/scripts.json](public/scripts.json) as fallback).
 - Keep `url` as the script filename (e.g. `uv.sh`) unless you intend an absolute URL.
+- A custom `command` may include `{scriptUrl}`, replaced at runtime with the resolved script URL (absolute URL, or `${baseUrl}/installs/<file>` under static export); use it to pass installer flags, e.g. `curl -fsSL {scriptUrl} | bash -s -- --version 1.2.3`.
 
 ## Static export / base path
 - Deploys may set `NEXT_PUBLIC_BASE_PATH` (see [next.config.js](next.config.js)). When changing asset fetching or URL generation, confirm paths still work under a non-root base path.

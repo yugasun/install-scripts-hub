@@ -121,4 +121,20 @@ export const rawScripts: RawScript[] = [
 			},
 		},
 	},
+	{
+		id: 'aliasmode',
+		url: 'aliasmode.sh',
+		sourceUrl: 'https://github.com/aliasmode/aliasmode',
+		command: 'curl -fsSL {scriptUrl} | bash -s -- --version 0.1.0-beta.77',
+		translations: {
+			en: {
+				name: 'aliasmode',
+				description: 'AliasMode - Free, open-source antidetect browser and local profile manager for macOS',
+			},
+			zh: {
+				name: 'aliasmode',
+				description: 'AliasMode - 免费开源的反检测浏览器与本地多账号配置管理器（macOS）',
+			},
+		},
+	},
 ];

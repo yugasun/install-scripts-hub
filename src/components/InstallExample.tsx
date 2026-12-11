@@ -62,11 +62,11 @@ export function InstallExample({ script }: InstallExampleProps) {
 						</div>
 						<div className="text-[10px] font-bold uppercase tracking-widest text-[hsl(var(--muted-foreground))] opacity-50">bash</div>
 					</div>
-					<div className="p-5 overflow-x-auto scrollbar-thin">
-						<pre className="font-mono text-sm text-[hsl(var(--foreground))] leading-relaxed selection:bg-[hsl(var(--primary)/0.3)]">
-							<code className="flex gap-3">
-								<span className="text-[hsl(var(--primary))] select-none opacity-50">$</span>
-								<span>{script.command}</span>
+					<div className="p-5">
+						<pre className="font-mono text-sm text-[hsl(var(--foreground))] leading-relaxed whitespace-pre-wrap break-all selection:bg-[hsl(var(--primary)/0.3)]">
+							<code className="flex items-start gap-3">
+								<span className="shrink-0 text-[hsl(var(--primary))] select-none opacity-50">$</span>
+								<span className="min-w-0">{script.command}</span>
 							</code>
 						</pre>
 					</div>

@@ -19,7 +19,7 @@ export class ScriptService {
 					sourceUrl: raw.sourceUrl,
 					name: translation.name,
 					description: translation.description,
-					command: raw.command || command,
+					command: raw.command ? raw.command.replace(/\{scriptUrl\}/g, scriptUrl) : command,
 				};
 			});
 		} catch (error) {

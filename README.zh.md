@@ -41,6 +41,7 @@ Install Scripts Hub 是一个集中式平台，提供各种流行开发工具和
 - `sdkman.sh` - 软件开发工具包管理器
 - `tailscale.sh` - VPN 网络服务
 - `uv.sh` - Python 包安装器和解析器
+- `aliasmode.sh` - AliasMode 反检测浏览器（macOS）
 
 ## 🛠 开发指南
 
