@@ -41,6 +41,7 @@ This project currently includes installation scripts for:
 - `sdkman.sh` - Software Development Kit Manager
 - `tailscale.sh` - VPN networking service
 - `uv.sh` - Python package installer and resolver
+- `aliasmode.sh` - AliasMode antidetect browser for macOS
 
 ## 🛠 Development
 
