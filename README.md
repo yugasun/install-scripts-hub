@@ -37,6 +37,7 @@ This project currently includes installation scripts for:
 - `fnm.sh` - Fast Node Manager for Node.js version management
 - `ghosts.sh` - Shell script installation tool
 - `netbird.sh` - Secure networking solution
+- `mise.sh` - Development tools, environment variables, and task runner
 - `oh-my-zsh.sh` - Oh My Zsh terminal framework
 - `sdkman.sh` - Software Development Kit Manager
 - `tailscale.sh` - VPN networking service

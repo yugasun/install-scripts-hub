@@ -107,6 +107,21 @@ export const rawScripts: RawScript[] = [
 		},
 	},
 	{
+		id: 'mise',
+		url: 'mise.sh',
+		sourceUrl: 'https://mise.jdx.dev/',
+		translations: {
+			en: {
+				name: 'mise',
+				description: 'Dev tools, environment variables, and tasks in one CLI',
+			},
+			zh: {
+				name: 'mise',
+				description: '统一管理开发工具、环境变量和任务的命令行工具',
+			},
+		},
+	},
+	{
 		id: 'netbird',
 		url: 'netbird.sh',
 		sourceUrl: 'https://github.com/netbirdio/netbird',

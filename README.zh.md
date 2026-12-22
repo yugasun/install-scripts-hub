@@ -37,6 +37,7 @@ Install Scripts Hub 是一个集中式平台，提供各种流行开发工具和
 - `fnm.sh` - Fast Node Manager，用于 Node.js 版本管理
 - `ghosts.sh` - Shell 脚本安装工具
 - `netbird.sh` - 安全网络解决方案
+- `mise.sh` - 开发工具、环境变量和任务运行器
 - `oh-my-zsh.sh` - Oh My Zsh 终端框架
 - `sdkman.sh` - 软件开发工具包管理器
 - `tailscale.sh` - VPN 网络服务
