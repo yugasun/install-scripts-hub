@@ -122,6 +122,21 @@ export const rawScripts: RawScript[] = [
 		},
 	},
 	{
+		id: 'tern',
+		url: 'tern.sh',
+		sourceUrl: 'https://github.com/stencil-hq/tern',
+		translations: {
+			en: {
+				name: 'Tern',
+				description: 'An open-source native terminal and workspace',
+			},
+			zh: {
+				name: 'Tern',
+				description: '开源原生终端与工作区',
+			},
+		},
+	},
+	{
 		id: 'netbird',
 		url: 'netbird.sh',
 		sourceUrl: 'https://github.com/netbirdio/netbird',
